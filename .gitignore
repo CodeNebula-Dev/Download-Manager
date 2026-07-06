@@ -1,0 +1,10 @@
+# Ignore everything by default
+*
+
+# Whitelist core software files
+!daemon.py
+!requirements.txt
+!example_config.json
+!test_daemon.py
+!README.md
+!.gitignore

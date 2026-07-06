@@ -1,0 +1,12 @@
+# Download Manager Daemon
+# Python Dependencies
+
+# Core dependency for cross-platform file system monitoring
+watchdog>=3.0.0
+
+# Standard library modules (included with Python):
+# - pathlib: Object-oriented filesystem paths
+# - shutil: High-level file operations
+# - logging: Flexible event logging
+# - json: JSON encoder and decoder
+# - typing: Type hints support

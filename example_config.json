@@ -1,0 +1,175 @@
+{
+    "_comment": "Bachi Custom Configuration Example",
+    "_usage": "Copy this file to ~/.bachi_config.json and customize",
+    
+    "Documents": {
+        "_description": "Document files"
+    },
+    "pdf": "Documents/PDFs",
+    "doc": "Documents/Word",
+    "docx": "Documents/Word",
+    "txt": "Documents/Text",
+    "rtf": "Documents/Text",
+    "odt": "Documents/OpenOffice",
+    "pages": "Documents/Pages",
+    
+    "Spreadsheets": {
+        "_description": "Spreadsheet files"
+    },
+    "xlsx": "Documents/Excel",
+    "xls": "Documents/Excel",
+    "csv": "Documents/CSV",
+    "numbers": "Documents/Numbers",
+    
+    "Presentations": {
+        "_description": "Presentation files"
+    },
+    "ppt": "Documents/PowerPoint",
+    "pptx": "Documents/PowerPoint",
+    "key": "Documents/Keynote",
+    
+    "Images": {
+        "_description": "Image files"
+    },
+    "jpg": "Images/Photos",
+    "jpeg": "Images/Photos",
+    "png": "Images/Graphics",
+    "gif": "Images/Graphics",
+    "bmp": "Images/Graphics",
+    "svg": "Images/Vectors",
+    "webp": "Images/Graphics",
+    "ico": "Images/Icons",
+    "heic": "Images/Photos",
+    "raw": "Images/RAW",
+    "cr2": "Images/RAW",
+    "nef": "Images/RAW",
+    
+    "Design": {
+        "_description": "Design files"
+    },
+    "psd": "Design/Photoshop",
+    "ai": "Design/Illustrator",
+    "sketch": "Design/Sketch",
+    "fig": "Design/Figma",
+    "xd": "Design/AdobeXD",
+    
+    "Videos": {
+        "_description": "Video files"
+    },
+    "mp4": "Videos/MP4",
+    "avi": "Videos/AVI",
+    "mkv": "Videos/MKV",
+    "mov": "Videos/QuickTime",
+    "wmv": "Videos/Windows",
+    "flv": "Videos/Flash",
+    "webm": "Videos/WebM",
+    "m4v": "Videos/M4V",
+    
+    "Audio": {
+        "_description": "Audio files"
+    },
+    "mp3": "Audio/Music",
+    "wav": "Audio/WAV",
+    "flac": "Audio/FLAC",
+    "aac": "Audio/AAC",
+    "ogg": "Audio/OGG",
+    "m4a": "Audio/M4A",
+    "wma": "Audio/WMA",
+    
+    "Archives": {
+        "_description": "Compressed files"
+    },
+    "zip": "Archives/ZIP",
+    "rar": "Archives/RAR",
+    "7z": "Archives/7Z",
+    "tar": "Archives/TAR",
+    "gz": "Archives/GZIP",
+    "bz2": "Archives/BZIP2",
+    
+    "Code": {
+        "_description": "Programming files"
+    },
+    "py": "Code/Python",
+    "js": "Code/JavaScript",
+    "ts": "Code/TypeScript",
+    "jsx": "Code/React",
+    "tsx": "Code/React",
+    "html": "Code/Web",
+    "css": "Code/Web",
+    "scss": "Code/Web",
+    "java": "Code/Java",
+    "cpp": "Code/CPP",
+    "c": "Code/C",
+    "h": "Code/Headers",
+    "sh": "Code/Scripts",
+    "bash": "Code/Scripts",
+    "ps1": "Code/PowerShell",
+    "rb": "Code/Ruby",
+    "go": "Code/Go",
+    "rs": "Code/Rust",
+    "swift": "Code/Swift",
+    "kt": "Code/Kotlin",
+    "php": "Code/PHP",
+    "sql": "Code/SQL",
+    "json": "Code/Data",
+    "xml": "Code/Data",
+    "yaml": "Code/Data",
+    "yml": "Code/Data",
+    
+    "Executables": {
+        "_description": "Executable and installer files"
+    },
+    "exe": "Programs/Windows",
+    "msi": "Programs/Installers",
+    "dmg": "Programs/macOS",
+    "pkg": "Programs/macOS",
+    "deb": "Programs/Linux",
+    "rpm": "Programs/Linux",
+    "appimage": "Programs/Linux",
+    "apk": "Programs/Android",
+    
+    "Fonts": {
+        "_description": "Font files"
+    },
+    "ttf": "Fonts/TrueType",
+    "otf": "Fonts/OpenType",
+    "woff": "Fonts/Web",
+    "woff2": "Fonts/Web",
+    
+    "3D": {
+        "_description": "3D model files"
+    },
+    "obj": "3D/Models",
+    "fbx": "3D/Models",
+    "blend": "3D/Blender",
+    "stl": "3D/Printing",
+    "3ds": "3D/Models",
+    
+    "Ebooks": {
+        "_description": "Ebook files"
+    },
+    "epub": "Books/EPUB",
+    "mobi": "Books/Kindle",
+    "azw": "Books/Kindle",
+    "azw3": "Books/Kindle",
+    
+    "Disk Images": {
+        "_description": "Disk and ISO files"
+    },
+    "iso": "DiskImages/ISO",
+    "img": "DiskImages/IMG",
+    "vdi": "DiskImages/VirtualBox",
+    "vmdk": "DiskImages/VMware",
+    
+    "Database": {
+        "_description": "Database files"
+    },
+    "db": "Database/SQLite",
+    "sqlite": "Database/SQLite",
+    "mdb": "Database/Access",
+    
+    "Torrents": {
+        "_description": "Torrent files"
+    },
+    "torrent": "Torrents"
+}
