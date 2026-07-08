@@ -1,8 +1,8 @@
-# 📥 Download Manager Daemon
+#  Download Manager Daemon
 
 A lightweight, high-performance background service (daemon) written in Python that automatically monitors a directory (like your `Downloads` folder) and organizes newly arrived or modified files into structured subfolders based on their file extensions.
 
-## ✨ Features
+##  Features
 
 - **Event-Driven Architecture**: Built using the `watchdog` library, utilizing native operating system filesystem event APIs (`FSEvents` on macOS, `inotify` on Linux, `ReadDirectoryChangesW` on Windows) for near-zero CPU usage when idle.
 - **Customizable Rules**: Easily map file extensions to custom folder paths via a simple JSON configuration file.
@@ -13,7 +13,7 @@ A lightweight, high-performance background service (daemon) written in Python th
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### 1. Install Dependencies
 This project requires Python 3.7+ and has only one external dependency:
@@ -70,7 +70,7 @@ If the daemon encounters an extension not listed in your config, it will place t
 
 ---
 
-## 🛠️ Command-Line Arguments
+## Command-Line Arguments
 
 | Flag | Argument | Description |
 |------|----------|-------------|
@@ -80,7 +80,7 @@ If the daemon encounters an extension not listed in your config, it will place t
 
 ---
 
-## 🧪 Running Tests
+##  Running Tests
 
 A comprehensive test suite is included to verify configuration loading, extension detection, organization logic, collision handling, and unknown extension handling.
 
